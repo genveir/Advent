@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.4.33122.133
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12430.235 oobstable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Advent2018", "Advent2018\Advent2018.csproj", "{55727D63-7C84-44E9-86E8-F99127B9EBC1}"
 EndProject
@@ -20,6 +20,8 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Advent2024", "Advent2024\Advent2024.csproj", "{B9CF2BE7-0D62-4294-8481-44958F174C39}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Advent2025", "Advent2025\Advent2025.csproj", "{4C6018D4-0888-1302-E501-436823A98968}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Advent2026", "Advent2026\Advent2026.csproj", "{3AF17366-7D65-B96D-A6F5-D21904D9F669}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -57,6 +59,10 @@ Global
 		{4C6018D4-0888-1302-E501-436823A98968}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4C6018D4-0888-1302-E501-436823A98968}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4C6018D4-0888-1302-E501-436823A98968}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AF17366-7D65-B96D-A6F5-D21904D9F669}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AF17366-7D65-B96D-A6F5-D21904D9F669}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AF17366-7D65-B96D-A6F5-D21904D9F669}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AF17366-7D65-B96D-A6F5-D21904D9F669}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
