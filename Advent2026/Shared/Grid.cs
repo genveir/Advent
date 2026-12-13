@@ -1,9 +1,15 @@
 ﻿namespace Advent2026.Shared;
+
 public class Grid<TCellType>
 {
     public TCellType[][] Cells { get; set; }
 
     public TCellType[] this[long index] => Cells[index];
+
+    public int Length => Cells.Length;
+
+    public int Height => Cells.Length;
+    public int Width => Cells[0].Length;
 
     public TCellType this[int x, int y]
     {
