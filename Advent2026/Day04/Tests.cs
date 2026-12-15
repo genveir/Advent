@@ -1,0 +1,45 @@
+﻿using FluentAssertions;
+using NUnit.Framework;
+
+namespace Advent2026.Day04;
+
+class Tests
+{
+    [TestCase(example, 16)]
+    public void Test1(string input, object output)
+    {
+        var sol = new Solution(input);
+
+        sol.GetResult1().Should().Be(output);
+    }
+
+    [TestCase(example2, 16)]
+    public void Test2(string input, object output)
+    {
+        var sol = new Solution(input);
+
+        sol.GetResult2().Should().Be(output);
+    }
+
+    public const string example = @"rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???";
+
+    public const string example2 = @"rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r";
+}
